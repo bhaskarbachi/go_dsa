@@ -3,11 +3,12 @@ package main
 import (
 	"fmt"
 
-	"github.com/bhaskarbachi/go_dsa/bubblesort"
+	"github.com/bhaskarbachi/go_dsa/duplicate"
 )
 
 func main() {
-	ua := []float64{878851, 1000, 78, 5444, 899}
-	bubblesort.Sort(ua)
-	fmt.Println(ua)
+	a := []int{5, 8, 1, 5}
+	fmt.Println(duplicate.IsItDuplicate(a, 5))
+	b := []int{1, 2, 3, 4, 5}
+	fmt.Println(duplicate.IsItDuplicate(b, 1))
 }
