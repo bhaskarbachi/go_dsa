@@ -3,11 +3,11 @@ package main
 import (
 	"fmt"
 
-	"github.com/bhaskarbachi/go_dsa/binarysearch"
+	"github.com/bhaskarbachi/go_dsa/bubblesort"
 )
 
 func main() {
-	oa := []float64{51, 78, 899, 1000, 5444, 8788}
-	fmt.Println(binarysearch.Search(oa, 1000))
-	fmt.Println(binarysearch.Search(oa, 0))
+	ua := []float64{878851, 1000, 78, 5444, 899}
+	bubblesort.Sort(ua)
+	fmt.Println(ua)
 }
