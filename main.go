@@ -3,12 +3,14 @@ package main
 import (
 	"fmt"
 
-	"github.com/bhaskarbachi/go_dsa/duplicate"
+	"github.com/bhaskarbachi/go_dsa/selectionsort"
 )
 
 func main() {
-	a := []int{5, 8, 1, 5}
-	fmt.Println(duplicate.IsItDuplicate(a, 5))
+	ua := []int{5, 8, 1, 5}
+	selectionsort.Sort(ua)
+	fmt.Println(ua)
 	b := []int{1, 2, 3, 4, 5}
-	fmt.Println(duplicate.IsItDuplicate(b, 1))
+	selectionsort.Sort(b)
+	fmt.Println(b)
 }
