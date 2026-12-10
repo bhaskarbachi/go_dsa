@@ -2,15 +2,33 @@ package main
 
 import (
 	"fmt"
+	"log"
 
-	"github.com/bhaskarbachi/go_dsa/intersection"
+	"github.com/bhaskarbachi/go_dsa/stack"
 )
 
 func main() {
-	a := []int{1, 4, 2, 4, 5}
-	b := []int{1, 2, 3}
-	fmt.Println(intersection.Do2(a, b))
-	c := []int{1, 2, 3, 4, 5}
-	d := []int{10, 20, 30, 40, 50}
-	fmt.Println(intersection.Do2(c, d))
+	s := stack.New[int]()
+	s.Push(1)
+	s.Push(3)
+	fmt.Println(s.Pop())
+	fmt.Println(s.Peek())
+	fmt.Println(s.Pop())
+	fmt.Println(s.Pop())
+
+	correct, err := stack.BracketLinter("( var x = { y: [1, 2, 3] } )")
+	if err != nil {
+		log.Println(err)
+	}
+	if correct {
+		fmt.Println("brackets mathcing is correct")
+	}
+
+	correct, err = stack.BracketLinter("(var x = { y: [1, 2, 3] } }")
+	if err != nil {
+		log.Println(err)
+	}
+	if correct {
+		fmt.Println("brackets mathcing is correct")
+	}
 }
