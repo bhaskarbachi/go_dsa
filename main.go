@@ -1,34 +1,15 @@
 package main
 
 import (
-	"fmt"
-	"log"
-
-	"github.com/bhaskarbachi/go_dsa/stack"
+	"github.com/bhaskarbachi/go_dsa/queue"
 )
 
 func main() {
-	s := stack.New[int]()
-	s.Push(1)
-	s.Push(3)
-	fmt.Println(s.Pop())
-	fmt.Println(s.Peek())
-	fmt.Println(s.Pop())
-	fmt.Println(s.Pop())
+	printer := queue.NewPrinter()
+	printer.Add("task 1")
+	printer.Add("task 2")
+	printer.Add("task 3")
 
-	correct, err := stack.BracketLinter("( var x = { y: [1, 2, 3] } )")
-	if err != nil {
-		log.Println(err)
-	}
-	if correct {
-		fmt.Println("brackets mathcing is correct")
-	}
+	printer.Run()
 
-	correct, err = stack.BracketLinter("(var x = { y: [1, 2, 3] } }")
-	if err != nil {
-		log.Println(err)
-	}
-	if correct {
-		fmt.Println("brackets mathcing is correct")
-	}
 }
