@@ -1,15 +1,14 @@
 package main
 
 import (
-	"github.com/bhaskarbachi/go_dsa/queue"
+	"fmt"
+
+	"github.com/bhaskarbachi/go_dsa/recursion"
 )
 
 func main() {
-	printer := queue.NewPrinter()
-	printer.Add("task 1")
-	printer.Add("task 2")
-	printer.Add("task 3")
-
-	printer.Run()
-
+	a := "ss"
+	fmt.Println(recursion.CountX(a))
+	fmt.Println(recursion.CountX("axsvsx"))
+	fmt.Println(recursion.CountX("xaagxsx"))
 }
