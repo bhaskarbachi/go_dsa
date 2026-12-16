@@ -3,12 +3,11 @@ package main
 import (
 	"fmt"
 
-	"github.com/bhaskarbachi/go_dsa/recursion"
+	"github.com/bhaskarbachi/go_dsa/dynamic"
 )
 
 func main() {
-	a := "ss"
-	fmt.Println(recursion.CountX(a))
-	fmt.Println(recursion.CountX("axsvsx"))
-	fmt.Println(recursion.CountX("xaagxsx"))
+	fmt.Println(dynamic.Fib(7, make(map[int]int)))
+	fmt.Println(dynamic.Fib2(7))
+
 }
