@@ -133,3 +133,23 @@ func (l *LinkedList[T]) DeleteAt(index int) error {
 	curr.next = curr.next.next
 	return nil
 }
+
+func (l *LinkedList[T]) Reverse() {
+	if l.head == nil {
+		return
+	}
+
+	var prev *node[T]
+	curr := l.head
+
+	for curr != nil {
+		next := curr.next
+
+		curr.next = prev
+
+		prev = curr
+		curr = next
+	}
+
+	l.head = prev
+}
